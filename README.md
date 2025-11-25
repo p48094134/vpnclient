@@ -19,7 +19,7 @@ This project serves as a proof-of-concept for a VPN client structure. It establi
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/yourusername/minivpn.git
+git clone https://github.com/p48094134/vpnclient
 cd minivpn
 go mod tidy
 go build -o alfavpn
